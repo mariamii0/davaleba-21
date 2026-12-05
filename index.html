@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MONO/TECH | Tech Essentials</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">MONO<span>/</span>TECH</a>
+        <nav>
+            <a href="#products">Shop</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <a href="#products" class="cart">Shop Now ↗</a>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="eyebrow">DESIGNED FOR EVERYDAY LIFE</p>
+            <h1>Technology,<br>simplified.</h1>
+            <p class="hero-text">
+                Thoughtfully designed essentials for your
+                workspace, creativity, and everyday routine.
+            </p>
+            <a href="#products" class="hero-button">Explore Collection ↓</a>
+        </section>
+
+        <section class="products" id="products">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">THE COLLECTION</p>
+                    <h2>Our Essentials</h2>
+                </div>
+                <p class="product-count">03 PRODUCTS</p>
+            </div>
+
+            <div class="product-grid">
+
+                <!-- Product 1 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <span class="product-number">01 / 03</span>
+                        <img
+                            src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=900&q=85"
+                            alt="Studio headphones"
+                        >
+                    </div>
+                    <div class="product-info">
+                        <p class="category">AUDIO / SOUND</p>
+                        <h3>Studio Headphones</h3>
+                        <p class="tagline">
+                            Hear every detail. Experience pure sound.
+                        </p>
+                        <div class="product-footer">
+                            <span class="price">$199</span>
+                            <button class="buy-button"
+                                onclick="addToCart('Studio Headphones', 199)">
+                                Add to Cart ↗
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 2 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <span class="product-number">02 / 03</span>
+                        <img
+                            src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=900&q=85"
+                            alt="Minimal desk lamp"
+                        >
+                    </div>
+                    <div class="product-info">
+                        <p class="category">LIGHTING / SPACE</p>
+                        <h3>Minimal Desk Lamp</h3>
+                        <p class="tagline">
+                            Better light. Better focus. Better work.
+                        </p>
+                        <div class="product-footer">
+                            <span class="price">$49</span>
+                            <button class="buy-button"
+                                onclick="addToCart('Desk Lamp', 49)">
+                                Add to Cart ↗
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 3 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <span class="product-number">03 / 03</span>
+                        <img
+                            src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=900&q=85"
+                            alt="Mechanical keyboard"
+                        >
+                    </div>
+                    <div class="product-info">
+                        <p class="category">DESK / PRODUCTIVITY</p>
+                        <h3>Mechanical Keyboard</h3>
+                        <p class="tagline">
+                            Precision typing. Effortless productivity.
+                        </p>
+                        <div class="product-footer">
+                            <span class="price">$129</span>
+                            <button class="buy-button"
+                                onclick="addToCart('Mechanical Keyboard', 129)">
+                                Add to Cart ↗
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <p class="eyebrow">LESS, BUT BETTER</p>
+            <h2>Good design.<br>Better everyday experiences.</h2>
+            <p>
+                We believe technology should be simple,
+                functional, and beautifully designed.
+            </p>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <a href="#" class="logo">MONO<span>/</span>TECH</a>
+        <p>© 2026 MONO/TECH. All rights reserved.</p>
+        <a href="mailto:hello@example.com">Get in touch ↗</a>
+    </footer>
+
+    <script>
+        function addToCart(product, price) {
+            alert(product + " added to cart — $" + price);
+        }
+    </script>
+
+</body>
+</html>
